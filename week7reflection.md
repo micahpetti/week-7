@@ -1,0 +1,7 @@
+week 7 reflection:
+
+In The Enchantment of The Archaeological Record Sara Parry discusses the nature of the "enchantment" of archaeology. She says,"What is crucial for my argument is that everyone (specialist and non-specialist alike) has the aptitude to be inspired, to feel, to be emotively engaged. Hoare (Reference Hoare2018: 2) captures the point neatly when she writes: ‘the ability to move and be moved is not a luxury; in recognising this and working with affective practices, we can develop strategies to explore instances of feeling in cultural and heritage experiences.’"
+Facination can be an equalizing force. When barriers to education are so prevalent it can be easy to forget this. Archaeology is not a dicipline that is meant tto be understood and gatekept for a select few. It can be enchanting for everyone. She also explores how archaeology can make us more in tune with kindness and community minded action. I think these points demonsrate the importnace of access to education as a human right. 
+
+The archaeology in space paper was extremely facinating to me. The special attention payed to form in many of our readings have helped to expand my understanding of archaeology as a practice or a way of thinking that can be used to examine all human experiences, including in space! The use of technology to observe these unique contexts stretches our understanding of the value of these technologies. 
+
